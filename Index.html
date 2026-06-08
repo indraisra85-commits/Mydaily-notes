@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Untuk Isra ❤️</title>
+
+<style>
+body{
+    margin:0;
+    padding:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#ff758c,#ff7eb3);
+    font-family:Arial, sans-serif;
+    overflow:hidden;
+}
+
+.card{
+    width:85%;
+    max-width:500px;
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 0 20px rgba(0,0,0,0.2);
+    text-align:center;
+    animation:fadeIn 2s ease;
+}
+
+h1{
+    color:#ff4f81;
+}
+
+h2{
+    color:#ff4f81;
+}
+
+p{
+    color:#555;
+    line-height:1.7;
+}
+
+.heart{
+    position:absolute;
+    color:red;
+    animation:naik 5s linear forwards;
+}
+
+@keyframes naik{
+    from{
+        transform:translateY(100vh);
+        opacity:1;
+    }
+    to{
+        transform:translateY(-100px);
+        opacity:0;
+    }
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:scale(0.8);
+    }
+    to{
+        opacity:1;
+        transform:scale(1);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <h1>❤️ Untuk Isra ❤️</h1>
+
+    <p>Hai Isra,</p>
+
+    <p>
+    Sudah lama ada sesuatu yang ingin kusampaikan.
+    Setiap kali melihatmu, ada perasaan yang sulit dijelaskan dengan kata-kata.
+    </p>
+
+    <p>
+    Hari ini aku memberanikan diri untuk mengatakannya...
+    </p>
+
+    <h2>💖 Aku Menyukaimu, Isra 💖</h2>
+
+    <p>
+    Terima kasih karena tanpa sadar telah membuat hari-hariku terasa lebih berwarna.
+    Apa pun jawabanmu nanti, aku hanya ingin kamu tahu bahwa perasaan ini tulus.
+    </p>
+
+    <p>
+    ✨ Dari seseorang yang mengagumimu ✨
+    </p>
+</div>
+
+<script>
+function buatHati(){
+    let hati = document.createElement("div");
+    hati.innerHTML = "❤️";
+    hati.className = "heart";
+    hati.style.left = Math.random() * 100 + "vw";
+    hati.style.fontSize = (20 + Math.random() * 25) + "px";
+
+    document.body.appendChild(hati);
+
+    setTimeout(() => {
+        hati.remove();
+    }, 5000);
+}
+
+setInterval(buatHati, 300);
+</script>
+
+</body>
+</html>
